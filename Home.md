@@ -3,8 +3,13 @@ This page is for the **Hi**gh Speed **Ca**vi**t**ation Tunnel, a water tunnel in
 
 ## System details
 
-_TODO_
-
+The test section measures 6inx6inx36in (0.15mx0.15mx0.91m)
+The test section velocities can exceed 13m/s
+Velocity and pressure can be independently controlled
+The test section has optical access from all four sides
+A custom designed lift and drag balance can provide instantaneous measurements of lift and drag forces
+The balance can withstand lift forces up to 960 N and drag forces up to 22 N
+Various hydrofoil sections are available to be tested
 
 ## Operation
 
